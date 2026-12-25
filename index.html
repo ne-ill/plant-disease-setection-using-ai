@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Sylva Leaf — Plant disease detection</title>
+<title>Disease-detection of plant using AI</title>
 <meta name="description" content="Photograph any plant or crop. Five AI models vote on what is wrong and show you how much they agree.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -787,7 +787,11 @@ const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const params = new URLSearchParams(location.search);
-const API_URL = (params.has("api") ? params.get("api") : "http://localhost:5000").replace(/\/$/,"");
+const API_URL = (
+  params.has("api")
+    ? params.get("api")
+    : "https://plant-disease-setection-using-ai.onrender.com"
+).replace(/\/$/, "");
 const DEMO = !API_URL;
 
 const VOTERS = [
