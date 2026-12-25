@@ -16,6 +16,8 @@ Keys are read ONLY from environment variables (.env locally, Render dashboard wh
 import base64, hashlib, io, json, logging, os, re, threading, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
+from flask import ...
+from flask_cors import ...
 
 import requests
 from dotenv import load_dotenv
